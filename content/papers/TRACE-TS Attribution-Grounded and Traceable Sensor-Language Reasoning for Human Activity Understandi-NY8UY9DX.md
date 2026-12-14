@@ -52,11 +52,13 @@ TRACE-TS 提出了一种归因引导的 Teacher–Student 框架，通过复杂�
 
 ### Stage 1
 
-提取expert HAR模型预测正确的样本继续（错误的直接舍去），利用 [[IG Integrated Gradients|IG]] 与[[SHAP SHapley Additive exPlanations|SHAP]]归因，然后送入teacher LLM（Qwen 3.5 122B-A10B，$冻结$）生成DAG，用于Stage 2的训练。这一阶段没有参数被训练
+提取expert HAR模型预测正确的样本继续（错误的直接舍去），利用 [[IG Integrated Gradients|IG]] 与[[SHAP SHapley Additive exPlanations|SHAP]]归因，然后送入teacher LLM（Qwen 3.5 122B-A10B，$冻结$）生成DAG，用于Stage 2的训练。这一阶段没有参数被训练。
 
 $$
 X\rightarrow C(X)\rightarrow \begin{cases} IG(X,C)\\ SHAP(X,C) \end{cases}
 $$
+
+归因的目的是避免大模型直接读取大量传感器数据。**先从传感器数据中提取一组具有较高模型归因分数的时空区域，再把这些区域转换成结构化的 Evidence，交给 Teacher LLM 生成推理图（DAG）。**
 
 $$
 A=\sqrt{\widetilde A^{IG}\cdot\widetilde A^{SHAP}}

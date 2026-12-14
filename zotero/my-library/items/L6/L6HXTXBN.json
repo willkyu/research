@@ -1,0 +1,145 @@
+{
+  "children": [
+    {
+      "accessDate": "2026-12-14T03:30:27Z",
+      "charset": "",
+      "contentType": "application/pdf",
+      "dateAdded": "2026-12-14T03:30:27Z",
+      "dateModified": "2026-12-14T03:30:27Z",
+      "filename": "Trirat 等 - 2026 - Universal Time-Series Representation Learning A Survey.pdf",
+      "itemType": "attachment",
+      "key": "FFS38RSJ",
+      "linkMode": "imported_url",
+      "parentItem": "L6HXTXBN",
+      "relations": {},
+      "tags": [],
+      "title": "Full Text PDF",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3817600?download=true"
+    }
+  ],
+  "meta": {
+    "attachments": [
+      {
+        "annotationCount": 0,
+        "contentType": "application/pdf",
+        "filename": "Trirat 等 - 2026 - Universal Time-Series Representation Learning A Survey.pdf",
+        "files": [],
+        "key": "FFS38RSJ",
+        "linkMode": "imported_url",
+        "status": "not-synced",
+        "title": "Full Text PDF",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3817600?download=true"
+      }
+    ],
+    "collections": [
+      "TS Representation Learning"
+    ],
+    "creators": [
+      "Trirat, Patara",
+      "Shin, Yooju",
+      "Kang, Junhyeok",
+      "Nam, Youngeun",
+      "Na, Jihye",
+      "Bae, Minyoung",
+      "Kim, Joeun",
+      "Kim, Byunghyun",
+      "Lee, Jae-Gil"
+    ],
+    "itemType": "journalArticle",
+    "libraryID": 1,
+    "libraryName": "我的文库",
+    "notes": [],
+    "title": "Universal Time-Series Representation Learning: A Survey",
+    "year": "2026",
+    "zoteroURI": "zotero://select/library/items/L6HXTXBN"
+  },
+  "zotero": {
+    "DOI": "10.1145/3817600",
+    "ISSN": "0360-0300",
+    "abstractNote": "Time-series data exists in every corner of real-world systems and services, ranging from satellites in the sky to wearable devices on human bodies. Learning representations by extracting and inferring valuable information from these time series is crucial for understanding the complex dynamics of particular phenomena and enabling informed decisions. With the learned representations, we can perform numerous downstream analyses more effectively. Among several approaches, deep learning has demonstrated remarkable performance in extracting hidden patterns and features from time-series data without manual feature engineering. This survey first presents a novel taxonomy based on three fundamental elements in designing state-of-the-art universal representation learning methods for time series. According to the proposed taxonomy, we comprehensively review existing studies and discuss their intuitions and insights into how these methods enhance the quality of learned representations. Finally, as a guideline for future studies, we summarize commonly used experimental setups and datasets and discuss several promising research directions.",
+    "accessDate": "2026-12-14T03:30:23Z",
+    "collections": [
+      "H4N2JVGG"
+    ],
+    "creators": [
+      {
+        "creatorType": "author",
+        "firstName": "Patara",
+        "lastName": "Trirat"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Yooju",
+        "lastName": "Shin"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Junhyeok",
+        "lastName": "Kang"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Youngeun",
+        "lastName": "Nam"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Jihye",
+        "lastName": "Na"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Minyoung",
+        "lastName": "Bae"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Joeun",
+        "lastName": "Kim"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Byunghyun",
+        "lastName": "Kim"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Jae-Gil",
+        "lastName": "Lee"
+      }
+    ],
+    "date": "2026-06-09",
+    "dateAdded": "2026-12-14T03:30:23Z",
+    "dateModified": "2026-12-14T03:30:29Z",
+    "issue": "12",
+    "itemType": "journalArticle",
+    "journalAbbreviation": "ACM Comput. Surv.",
+    "key": "L6HXTXBN",
+    "libraryCatalog": "ACM Digital Library",
+    "pages": "321:1–321:40",
+    "publicationTitle": "ACM Computing Surveys",
+    "relations": {},
+    "shortTitle": "Universal Time-Series Representation Learning",
+    "tags": [
+      {
+        "tag": "Time series",
+        "type": 1
+      },
+      {
+        "tag": "neural networks",
+        "type": 1
+      },
+      {
+        "tag": "representation learning",
+        "type": 1
+      },
+      {
+        "tag": "temporal modeling",
+        "type": 1
+      }
+    ],
+    "title": "Universal Time-Series Representation Learning: A Survey",
+    "url": "https://dl.acm.org/doi/10.1145/3817600",
+    "volume": "58"
+  }
+}

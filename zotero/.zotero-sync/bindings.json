@@ -5,26 +5,39 @@
       "library": {
         "type": "user"
       },
-      "md5": "6194fbd56b9d198295ade7afcd745ecf",
-      "noteKey": "P7XGL47Y",
-      "noteMd5": "647f16c13ff810f78b75a995b517341c",
+      "md5": "91997dc0aeb7518bff38983fa34ee424",
+      "noteKey": "9YT6DQWU",
+      "noteMd5": "7c5c903d7ef0d24b4392fcf9c59aea86",
       "noteVersion": 0,
-      "parentKey": "B8MHDLAM",
-      "path": "content/papers/SensorLM Learning the Language of Wearable Sensors-GDWE58BQ.md",
-      "updated": "2026-11-24T11:54:31.544Z"
+      "parentKey": "L8BBCIJI",
+      "path": "content/papers/SensorLLM Aligning Large Language Models with Motion Sensors for Human Activity Recognition-9YT6DQWU.md",
+      "updated": "2026-12-14T11:32:14.960Z"
     },
     {
       "images": [],
       "library": {
         "type": "user"
       },
-      "md5": "54d5b2c20fe66156409d71a57a093fa8",
+      "md5": "736c3f171bb5216e402d40c2c74239ab",
+      "noteKey": "P7XGL47Y",
+      "noteMd5": "0a1f4e023fd502124e94148b79efd201",
+      "noteVersion": 0,
+      "parentKey": "B8MHDLAM",
+      "path": "content/papers/SensorLM Learning the Language of Wearable Sensors-GDWE58BQ.md",
+      "updated": "2026-12-14T11:32:14.965Z"
+    },
+    {
+      "images": [],
+      "library": {
+        "type": "user"
+      },
+      "md5": "34755b12d2b320d1b00b5abf5f4db82a",
       "noteKey": "NY8UY9DX",
-      "noteMd5": "6be0b3ad8d0c13a838c7b2fdedc2bfe4",
+      "noteMd5": "68fae633f8a523924e75275a7e946bce",
       "noteVersion": 0,
       "parentKey": "EPQWN555",
       "path": "content/papers/TRACE-TS Attribution-Grounded and Traceable Sensor-Language Reasoning for Human Activity Understandi-NY8UY9DX.md",
-      "updated": "2026-11-24T11:54:31.548Z"
+      "updated": "2026-12-14T11:32:14.968Z"
     }
   ],
   "generator": "zotero-quartz-workspace-sync",

@@ -41,7 +41,9 @@ $itemKey: P7XGL47Y
 # SensorLM: Learning the Language of Wearable Sensors
 ## 一句话概括
 
-最大的贡献是数据集：从大量sensor数据中对齐的文本描述标签，包括statistical、structural与semantic
+![[Pasted image 20261202114538.png]]
+
+最大的贡献是数据集：从大量sensor数据中对齐的文本描述标签，包括statistical、structural与semantic。此外SensorLM主要是为了学习通用的Sensor-Language Representation。未使用预训练大语言模型。主要是**zero-shot**、**few-shot**、与**跨模态检索**的任务。
 
 ## 研究问题与贡献
 
@@ -70,13 +72,13 @@ $itemKey: P7XGL47Y
 
 对每个时间序列使用滑动窗口，主要检测一些预定义好的趋势，例如：
 
-|Pattern|含义|
-|---|---|
-|Increasing Trend|持续上升趋势|
-|Decreasing Trend|持续下降趋势|
-|Stable Trend|相对稳定|
-|Spike|突然出现的峰值|
-|Drop|突然下降|
+| Pattern          | 含义      |
+| ---------------- | ------- |
+| Increasing Trend | 持续上升趋势  |
+| Decreasing Trend | 持续下降趋势  |
+| Stable Trend     | 相对稳定    |
+| Spike            | 突然出现的峰值 |
+| Drop             | 突然下降    |
 
 并使用预先设计好的句式模板生成文本。
 
@@ -93,6 +95,18 @@ $itemKey: P7XGL47Y
 captionning loss的Ground-truth Caption就是sensor-text pair中的text。
 
 输入：$(X_\text{24h},Y_\text{captions})$ ，模型内部将sensor data切为二位patch，例如$patch\_size=(2,10)$就是两个传感器，十分钟（在这里时间尺度为一分钟）的矩阵数据。
+
+## Loss
+
+由于[[CoCa Contrastive Captioners|CoCa]]的架构，
+
+$$
+\mathcal{L}_\text{SensorLM}=\lambda_\text{con}\mathcal{L}_\text{con}+\lambda_\text{cap}\mathcal{L}_\text{cap}
+$$
+其中，$\mathcal{L}_\text{con}$是[[CLIP Contrastive Language–Image Pretraining|CLIP]]的双向对比学习损失（sensor2text和text2sensor）之和，$\mathcal{L}_\text{cap}$是[[Captioning]]的生成式损失Causal Language Modeling Loss。
+
+
+
 ## 数据与实验
 
 数据来源、评价指标、比较基线与关键条件。

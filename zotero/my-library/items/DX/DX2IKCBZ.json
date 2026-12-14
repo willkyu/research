@@ -1,0 +1,109 @@
+{
+  "children": [
+    {
+      "accessDate": "2026-12-14T05:16:44Z",
+      "charset": "",
+      "contentType": "application/pdf",
+      "dateAdded": "2026-12-14T05:16:44Z",
+      "dateModified": "2026-12-14T05:16:44Z",
+      "filename": "Cai 等 - 2026 - Adapting Pretrained Large Vision Models for Sensor-based Activity Recognition.pdf",
+      "itemType": "attachment",
+      "key": "U36D98VW",
+      "lastRead": 1797225415,
+      "linkMode": "imported_url",
+      "parentItem": "DX2IKCBZ",
+      "relations": {},
+      "tags": [],
+      "title": "Full Text PDF",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3832003?download=true"
+    }
+  ],
+  "meta": {
+    "attachments": [
+      {
+        "annotationCount": 0,
+        "contentType": "application/pdf",
+        "filename": "Cai 等 - 2026 - Adapting Pretrained Large Vision Models for Sensor-based Activity Recognition.pdf",
+        "files": [],
+        "key": "U36D98VW",
+        "linkMode": "imported_url",
+        "status": "not-synced",
+        "title": "Full Text PDF",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3832003?download=true"
+      }
+    ],
+    "collections": [
+      "wearable sensors"
+    ],
+    "creators": [
+      "Cai, Yize",
+      "Feng, Rui",
+      "Cai, Kunlin",
+      "Liu, Yunhuai",
+      "Guo, Baoshen",
+      "Hong, Zhiqing"
+    ],
+    "itemType": "journalArticle",
+    "libraryID": 1,
+    "libraryName": "我的文库",
+    "notes": [],
+    "title": "Adapting Pretrained Large Vision Models for Sensor-based Activity Recognition",
+    "year": "2026",
+    "zoteroURI": "zotero://select/library/items/DX2IKCBZ"
+  },
+  "zotero": {
+    "DOI": "10.1145/3832003",
+    "abstractNote": "Understanding and recognizing human activities from low-cost wearable sensors has attracted increasing attention in recent years. To achieve this goal, numerous learning models and augmentation approaches have been developed. While effective in certain scenarios, their performance is often limited due to the distribution shift between the training and testing data collected from different users or different body placements. Moreover, collecting large-scale and diverse sensor training data is costly and labor-intensive, which further exacerbates the data scarcity problem in HAR. To mitigate these challenges, in this work, we propose VisionHAR, a novel HAR framework that borrows knowledge from other data-rich modalities, i.e., low-cost and internet-scale image data. We first “draw” continuous sensor data on a figure to preserve both their temporal and periodic patterns. Then, we design a parameter-efficient transfer learning method to utilize the generalization capability of Large Vision Models (LVMs) pretrained on large-scale image data. To enable real-time activity recognition on edge devices, we further design a novel distillation approach to learn a highly effective and efficient student model, which achieves comparable performance with significantly fewer parameters. We evaluate our model in two main settings, i.e., cross-domain HAR and complex HAR (more than 18 activity categories). Experimental results show that VisionHAR outperforms the best existing HAR models by at least 8.22% in average accuracy and 11.48% in F1-score for cross-domain HAR with 1,460 times fewer parameters, and 7.62% in average accuracy and 7.86% in F1-score for complex HAR. Our findings suggest that the knowledge learned from vision data is generalizable to continuous sensor data, which provides a new potential solution for the data shortage issue in the activity recognition community. We release our code at https://github.com/saiketa/VisionHAR for future studies in the ubiquitous computing community.",
+    "accessDate": "2026-12-14T05:16:42Z",
+    "collections": [
+      "GJSU8GZQ"
+    ],
+    "creators": [
+      {
+        "creatorType": "author",
+        "firstName": "Yize",
+        "lastName": "Cai"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Rui",
+        "lastName": "Feng"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Kunlin",
+        "lastName": "Cai"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Yunhuai",
+        "lastName": "Liu"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Baoshen",
+        "lastName": "Guo"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Zhiqing",
+        "lastName": "Hong"
+      }
+    ],
+    "date": "2026-09-30",
+    "dateAdded": "2026-12-14T05:16:42Z",
+    "dateModified": "2026-12-14T05:16:42Z",
+    "issue": "3",
+    "itemType": "journalArticle",
+    "journalAbbreviation": "Proc. ACM Interact. Mob. Wearable Ubiquitous Technol.",
+    "key": "DX2IKCBZ",
+    "libraryCatalog": "ACM Digital Library",
+    "pages": "82:1–82:31",
+    "publicationTitle": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+    "relations": {},
+    "tags": [],
+    "title": "Adapting Pretrained Large Vision Models for Sensor-based Activity Recognition",
+    "url": "https://dl.acm.org/doi/10.1145/3832003",
+    "volume": "10"
+  }
+}

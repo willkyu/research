@@ -1,0 +1,150 @@
+{
+  "children": [
+    {
+      "dateAdded": "2026-11-26T04:31:46Z",
+      "dateModified": "2026-12-14T11:32:07Z",
+      "itemType": "note",
+      "key": "9YT6DQWU",
+      "note": "<div data-schema-version=\"9\"><h1>SensorLLM: Aligning Large Language Models with Motion Sensors for Human Activity Recognition</h1>\n<h2>一句话概括</h2>\n<p>以[[HAR Human Activity Recognition|HAR]]任务为主要目标，希望解决加入LLM会带来的一系列问题。利用统计信息与自定义模板（又是模板）生成QA Pairs，从而对齐Sensor Embedding与LLM的语言空间（单通道）。然后用该alignment module针对HAR任务调整（多通道）。</p>\n<h2>研究问题</h2>\n<p>将LLM引入HAR有以下问题：</p>\n<ol>\n<li><strong>Numerical encoding issues</strong><span>，语言模型的tokenizer是为文本设计的，难以有效处理数值数据。可能会将连续数值视为相互独立的token，无法保留时间依赖关系。</span></li>\n<li><strong>Sequence length constraints</strong><span>，复杂的数值序列往往超过 LLM 的最大上下文长度，导致序列截断、信息丢失以及计算成本增加。</span></li>\n<li><strong>Multivariate complexity</strong><span>，LLM 通常以单变量形式处理输入，因此难以在保留通道间依赖关系的同时，对多变量传感器数据进行编码。</span></li>\n<li><strong>Prompt engineering challenges</strong><span>，如何设计有效的 Prompt，使 LLM 能够理解数值传感器读数、检测变化趋势并识别人体活动，仍然是一个挑战。</span></li>\n</ol>\n<h2>方法</h2>\n<p><img src=\"Pasted%20image%2020261130120927.png\" alt=\"\"></p>\n<pre class=\"math\">$$\\boxed{ \\begin{aligned} \n\t\\text{Stage 1: }&#x26; \\min_{\\theta_{\\mathrm{MLP}}}\\mathcal L_{\\mathrm{gen}} \\\\\n\t\\text{Stage 2: }&#x26; \\min_{\\theta_{\\mathrm{cls}}}\\mathcal L_{\\mathrm{cls}}\n\\end{aligned} } $$</pre>\n<h2>Loss</h2>\n<h3>Stage1</h3>\n<p><strong>Causal Language Modeling Loss</strong></p>\n<pre class=\"math\">$$\\mathcal{L}_\\text{gen}=-\\sum^{N-1}_{i=0}\\log P(z^t_i\\vert Z_{t&#x3C;i},Z_s)$$</pre>\n<h3>Stage2</h3>\n<p><strong>Classification Cross-Entropy Loss</strong></p>\n<pre class=\"math\">$$\\mathcal{L}_\\text{cls}=-\\sum^{M-1}_{i=0}y_i\\log\\hat{y}_i $$</pre>\n<h2>数据与实验</h2>\n<p>数据来源、评价指标、比较基线与关键条件。</p>\n<h2>关键结果与证据</h2>\n<p>记录对应页码、章节、图表或公式编号。</p>\n<h2>局限与适用范围</h2>\n<p>区分作者报告的局限与自己的判断。</p>\n<h2>与已有研究的关系</h2>\n<ul>\n<li><span>相关论文：</span></li>\n<li><span>相关概念：</span></li>\n<li><span>相关研究方向：</span></li>\n</ul>\n<h2>我的判断与待核实问题</h2>\n<h2>下一步</h2>\n<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled><span> </span><span>核对关键结论与原文</span></li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled><span> </span><span>核对文献元数据和来源链接</span></li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled><span> </span><span>补充论文与概念之间的双链</span></li>\n</ul>\n<h2>原有笔记内容</h2>\n<p>Comment: Accepted by EMNLP 2025 Main Conference</p></div>",
+      "parentItem": "L8BBCIJI",
+      "relations": {},
+      "tags": []
+    },
+    {
+      "accessDate": "2026-11-26T04:31:54Z",
+      "charset": "",
+      "contentType": "application/pdf",
+      "dateAdded": "2026-11-26T04:31:54Z",
+      "dateModified": "2026-11-26T04:31:54Z",
+      "filename": "Li 等 - 2025 - SensorLLM Aligning Large Language Models with Motion Sensors for Human Activity Recognition.pdf",
+      "itemType": "attachment",
+      "key": "FFYMGK42",
+      "lastRead": 1797228733,
+      "linkMode": "imported_url",
+      "parentItem": "L8BBCIJI",
+      "relations": {},
+      "tags": [],
+      "title": "Preprint PDF",
+      "url": "http://arxiv.org/pdf/2410.10624v4"
+    },
+    {
+      "accessDate": "2026-11-26T04:31:47Z",
+      "charset": "utf-8",
+      "contentType": "text/html",
+      "dateAdded": "2026-11-26T04:31:47Z",
+      "dateModified": "2026-11-26T04:31:47Z",
+      "filename": "2410.html",
+      "itemType": "attachment",
+      "key": "P4WDQ8ZB",
+      "linkMode": "imported_url",
+      "parentItem": "L8BBCIJI",
+      "relations": {},
+      "tags": [],
+      "title": "Snapshot",
+      "url": "http://arxiv.org/abs/2410.10624"
+    }
+  ],
+  "meta": {
+    "attachments": [
+      {
+        "annotationCount": 0,
+        "contentType": "application/pdf",
+        "filename": "Li 等 - 2025 - SensorLLM Aligning Large Language Models with Motion Sensors for Human Activity Recognition.pdf",
+        "files": [],
+        "key": "FFYMGK42",
+        "linkMode": "imported_url",
+        "status": "not-synced",
+        "title": "Preprint PDF",
+        "url": "http://arxiv.org/pdf/2410.10624v4"
+      },
+      {
+        "annotationCount": 0,
+        "contentType": "text/html",
+        "filename": "2410.html",
+        "files": [],
+        "key": "P4WDQ8ZB",
+        "linkMode": "imported_url",
+        "status": "not-synced",
+        "title": "Snapshot",
+        "url": "http://arxiv.org/abs/2410.10624"
+      }
+    ],
+    "collections": [
+      "wearable sensors"
+    ],
+    "creators": [
+      "Li, Zechen",
+      "Deldari, Shohreh",
+      "Chen, Linyao",
+      "Xue, Hao",
+      "Salim, Flora D."
+    ],
+    "itemType": "preprint",
+    "libraryID": 1,
+    "libraryName": "我的文库",
+    "notes": [
+      {
+        "key": "9YT6DQWU",
+        "title": "SensorLLM: Aligning Large Language Models with Motion Sensors for Human Activity Recognition"
+      }
+    ],
+    "title": "SensorLLM: Aligning Large Language Models with Motion Sensors for Human Activity Recognition",
+    "year": "2025",
+    "zoteroURI": "zotero://select/library/items/L8BBCIJI"
+  },
+  "zotero": {
+    "DOI": "10.48550/arXiv.2410.10624",
+    "abstractNote": "We introduce SensorLLM, a two-stage framework that enables Large Language Models (LLMs) to perform human activity recognition (HAR) from sensor time-series data. Despite their strong reasoning and generalization capabilities, LLMs remain underutilized for motion sensor data due to the lack of semantic context in time-series, computational constraints, and challenges in processing numerical inputs. SensorLLM addresses these limitations through a Sensor-Language Alignment stage, where the model aligns sensor inputs with trend descriptions. Special tokens are introduced to mark channel boundaries. This alignment enables LLMs to capture numerical variations, channel-specific features, and data of varying durations, without requiring human annotations. In the subsequent Task-Aware Tuning stage, we refine the model for HAR classification, achieving performance that matches or surpasses state-of-the-art methods. Our results demonstrate that SensorLLM evolves into an effective sensor learner, reasoner, and classifier through human-intuitive Sensor-Language Alignment, generalizing across diverse HAR datasets. We believe this work establishes a foundation for future research on time-series and text alignment, paving the way for foundation models in sensor data analysis. Our codes are available at https://github.com/zechenli03/SensorLLM.",
+    "accessDate": "2026-11-26T04:31:46Z",
+    "archiveID": "arXiv:2410.10624",
+    "collections": [
+      "GJSU8GZQ"
+    ],
+    "creators": [
+      {
+        "creatorType": "author",
+        "firstName": "Zechen",
+        "lastName": "Li"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Shohreh",
+        "lastName": "Deldari"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Linyao",
+        "lastName": "Chen"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Hao",
+        "lastName": "Xue"
+      },
+      {
+        "creatorType": "author",
+        "firstName": "Flora D.",
+        "lastName": "Salim"
+      }
+    ],
+    "date": "2025-08-24",
+    "dateAdded": "2026-11-26T04:31:46Z",
+    "dateModified": "2026-11-26T04:31:49Z",
+    "extra": "arXiv:2410.10624 [cs.CL]",
+    "itemType": "preprint",
+    "key": "L8BBCIJI",
+    "language": "en-US",
+    "libraryCatalog": "arXiv.org",
+    "relations": {},
+    "repository": "arXiv",
+    "shortTitle": "SensorLLM",
+    "tags": [
+      {
+        "tag": "Computer Science - Computation and Language",
+        "type": 1
+      }
+    ],
+    "title": "SensorLLM: Aligning Large Language Models with Motion Sensors for Human Activity Recognition",
+    "url": "http://arxiv.org/abs/2410.10624"
+  }
+}
